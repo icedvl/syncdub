@@ -1,5 +1,26 @@
 // SyncDub: лендинг. Переключатель языка, статус синхронизации на макете телефона, мелочи навигации.
 (() => {
+  // ---- Анонимная статистика: просмотры страниц и скачивания. Без cookies и идентификаторов ----
+  const track = (name, s1, s2) => {
+    try {
+      const body = JSON.stringify({ src: 'site', name, lang: document.documentElement.lang || '', s1, s2 });
+      if (!navigator.sendBeacon || !navigator.sendBeacon('/api/e', body)) fetch('/api/e', { method: 'POST', body, keepalive: true });
+    } catch (e) { /* статистика не важнее сайта */ }
+  };
+  if (location.hostname === 'syncdub.app') {
+    let ref = '';
+    try { const r = document.referrer && new URL(document.referrer); if (r && r.hostname !== location.hostname) ref = r.hostname; } catch (e) {}
+    track('pageview', location.pathname, ref);
+    document.addEventListener('click', e => {
+      const a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      const h = a.href;
+      const kind = /SyncDub-android\.apk/.test(h) ? 'android-apk' : /Packer-mac/.test(h) ? 'mac' : /Packer-windows/.test(h) ? 'windows'
+        : /Packer-linux/.test(h) ? 'linux' : /apps\.apple\.com/.test(h) ? 'app-store' : /play\.google\.com/.test(h) ? 'google-play' : null;
+      if (kind) track('download', kind);
+    });
+  }
+
   const year = document.querySelector('[data-year]');
   if (year) year.textContent = new Date().getFullYear();
 
@@ -9,8 +30,6 @@
     lang.querySelectorAll('a[data-lang]').forEach(a => {
       a.addEventListener('click', () => {
         try { localStorage.setItem('syncdub-lang', a.dataset.lang); } catch (e) { /* приватный режим */ }
-        // остаёмся в том же разделе страницы
-        if (location.hash) a.href = a.href.split('#')[0] + location.hash;
       });
     });
     const close = () => lang.removeAttribute('open');

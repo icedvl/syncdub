@@ -1,7 +1,24 @@
-// SyncDub: лендинг. Статус синхронизации на макете телефона, мелочи навигации.
+// SyncDub: лендинг. Переключатель языка, статус синхронизации на макете телефона, мелочи навигации.
 (() => {
   const year = document.querySelector('[data-year]');
   if (year) year.textContent = new Date().getFullYear();
+
+  // ---- Язык: выбор запоминается, после него сайт больше не угадывает язык по браузеру ----
+  const lang = document.querySelector('.lang');
+  if (lang) {
+    lang.querySelectorAll('a[data-lang]').forEach(a => {
+      a.addEventListener('click', () => {
+        try { localStorage.setItem('syncdub-lang', a.dataset.lang); } catch (e) { /* приватный режим */ }
+        // остаёмся в том же разделе страницы
+        if (location.hash) a.href = a.href.split('#')[0] + location.hash;
+      });
+    });
+    const close = () => lang.removeAttribute('open');
+    document.addEventListener('click', e => { if (lang.open && !lang.contains(e.target)) close(); });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && lang.open) { close(); lang.querySelector('summary').focus(); }
+    });
+  }
 
   // Граница у шапки после прокрутки
   const top = document.querySelector('.top');
@@ -32,7 +49,7 @@
 
   // ---- Hero: телефон сначала ищет место в фильме, потом входит в синхрон ----
   const phone = document.querySelector('.phone');
-  if (!phone) return;
+  if (!phone || phone.classList.contains('has-shot')) return;
   const hero = document.querySelector('.hero');
   const status = phone.querySelector('[data-status]');
   const statusText = status?.querySelector('span');
@@ -44,7 +61,7 @@
   const setStatus = synced => {
     phone.classList.toggle('searching', !synced);
     hero?.classList.toggle('searching', !synced);
-    if (statusText) statusText.textContent = synced ? 'Синхронизировано' : 'Ищу место в фильме…';
+    if (statusText) statusText.textContent = synced ? status.dataset.synced : status.dataset.searching;
     arcs.forEach(a => a.setAttribute('stroke-dasharray', `${synced ? PROGRESS : 0} 100`));
   };
 

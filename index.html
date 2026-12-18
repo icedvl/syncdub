@@ -3,29 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Синхрон: русский дубляж в любом кинотеатре</title>
+<title>SyncDub: русский дубляж в любом кинотеатре</title>
 <meta name="description" content="Смотрите фильмы в местном кинотеатре за границей и слушайте русский дубляж в наушниках. Телефон слышит зал и сам держит дорожку в синхроне с экраном.">
-<meta name="theme-color" content="#0A0A0F">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0D1220">
+<link rel="icon" href="assets/favicon-64.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<!-- TODO: когда будет домен, заменить относительные пути в og:url и og:image на абсолютные -->
+<link rel="canonical" href="https://syncdub.app/">
+<meta property="og:url" content="https://syncdub.app/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
-<meta property="og:site_name" content="Синхрон">
-<meta property="og:title" content="Синхрон: русский дубляж в любом кинотеатре">
+<meta property="og:site_name" content="SyncDub">
+<meta property="og:title" content="SyncDub: русский дубляж в любом кинотеатре">
 <meta property="og:description" content="Телефон слышит зал и сам держит русскую дорожку в синхроне с фильмом на экране. Вы слушаете её в наушниках.">
-<meta property="og:image" content="assets/og.png">
+<meta property="og:image" content="https://syncdub.app/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Синхрон, в начало"><img src="assets/icon-256.png" alt="" width="32" height="32">Синхрон</a>
+    <a class="brand" href="#top" aria-label="SyncDub, в начало"><img class="app-icon" src="assets/icon-256.png" alt="" width="34" height="34">SyncDub</a>
     <nav class="nav" aria-label="Разделы">
       <a class="nav-link" href="#how">Как это работает</a>
       <a class="nav-link" href="#guide">Инструкция</a>
@@ -39,28 +40,9 @@
 <main id="main">
   <!-- ======== Hero ======== -->
   <section class="hero" id="top">
-    <svg class="hero-waves" aria-hidden="true" focusable="false">
-      <defs>
-        <linearGradient id="wWhite" x1="0" x2="1" y1="0" y2="0">
-          <stop offset="0" stop-color="#F4F1EC" stop-opacity="0"/>
-          <stop offset=".35" stop-color="#F4F1EC" stop-opacity=".55"/>
-          <stop offset="1" stop-color="#F4F1EC" stop-opacity=".9"/>
-        </linearGradient>
-        <linearGradient id="wAmber" x1="0" x2="1" y1="0" y2="0">
-          <stop offset="0" stop-color="#FFB547" stop-opacity="0"/>
-          <stop offset=".3" stop-color="#FFB547" stop-opacity=".8"/>
-          <stop offset=".65" stop-color="#FF9A3F" stop-opacity="1"/>
-          <stop offset="1" stop-color="#FF7A3D" stop-opacity="0"/>
-        </linearGradient>
-        <filter id="wGlow" x="-10%" y="-200%" width="120%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
-      </defs>
-      <path class="w-glow" fill="none" stroke="#FF8A3D" stroke-width="6" stroke-opacity=".45" filter="url(#wGlow)"/>
-      <path class="w-white" fill="none" stroke="url(#wWhite)" stroke-width="2" stroke-linecap="round"/>
-      <path class="w-amber" fill="none" stroke="url(#wAmber)" stroke-width="2.5" stroke-linecap="round"/>
-    </svg>
-
     <div class="wrap hero-grid">
       <div class="hero-copy">
+        <img class="hero-icon" src="assets/icon-512.png" alt="" width="100" height="100">
         <h1>Русский дубляж в&nbsp;любом кинотеатре</h1>
         <p class="lead">Сеанс идёт на английском, а у вас в наушниках русская дорожка. Телефон слушает зал и сам подгоняет её под то, что на экране. Хватит и одного наушника, второй можно отдать спутнику.</p>
         <div class="stores">
@@ -71,7 +53,7 @@
           </a>
           <!-- TODO: заменить на ссылку Google Play после публикации -->
           <a class="store" href="#googleplay">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#5BE49B" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#FFB547" d="m16.9 8.5-3.5 3.5 3.5 3.5 3.9-2.2c1-.6 1-2 0-2.6l-3.9-2.2z"/><path fill="#FF7A3D" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.9-6.6-3.5-3.5z"/><path fill="#F4F1EC" d="M13.4 12 16.9 8.5 5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#3DDC84" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#FFB15C" d="m16.9 8.5-3.5 3.5 3.5 3.5 3.9-2.2c1-.6 1-2 0-2.6l-3.9-2.2z"/><path fill="#FF8A2A" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.9-6.6-3.5-3.5z"/><path fill="#F3F5F9" d="M13.4 12 16.9 8.5 5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12z"/></svg>
             <span><small>Доступно в</small><b>Google Play</b></span>
           </a>
         </div>
@@ -82,31 +64,38 @@
         <div class="phone" role="img" aria-label="Экран приложения: фильм синхронизирован, позиция 1:12:33">
           <div class="screen" aria-hidden="true">
             <div class="island"></div>
-            <div class="app-title">Вечерний сеанс</div>
-            <div class="app-sub">Русская дорожка</div>
-            <div class="ring">
-              <svg viewBox="0 0 100 100">
-                <defs>
-                  <linearGradient id="ringG" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0" stop-color="#FFB547"/><stop offset="1" stop-color="#FF7A3D"/>
-                  </linearGradient>
-                </defs>
-                <circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="3.2"/>
-                <circle class="ring-arc" cx="50" cy="50" r="45" fill="none" stroke="url(#ringG)" stroke-width="3.2" stroke-linecap="round" pathLength="100" stroke-dasharray="54 100"/>
-              </svg>
-              <div class="ring-center">
-                <div class="ring-time" data-time>1:12:33</div>
-                <div class="ring-total">из 2:14:05</div>
-              </div>
+            <div class="app-bar">
+              <span class="app-back"><svg viewBox="0 0 12 12" fill="none" stroke="#F3F5F9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 2.5 4 6l3.5 3.5"/></svg></span>
+              <span><span class="app-title">Вечерний сеанс</span><span class="app-sub">Русская дорожка · дубляж</span></span>
             </div>
-            <div class="status" data-status><i></i><span>Синхронизировано</span></div>
-            <div class="eq"><i style="height:6px"></i><i style="height:10px"></i><i style="height:16px"></i><i style="height:12px"></i><i style="height:22px"></i><i style="height:28px"></i><i style="height:18px"></i><i style="height:24px"></i><i style="height:30px"></i><i style="height:20px"></i><i style="height:14px"></i><i style="height:24px"></i><i style="height:18px"></i><i style="height:10px"></i><i style="height:16px"></i><i style="height:22px"></i><i style="height:12px"></i><i style="height:8px"></i><i style="height:14px"></i><i style="height:6px"></i></div>
-            <div class="eq-label">Голос играет в наушниках</div>
-            <div class="shift">
+            <div class="m-card glass">
+              <div class="ring">
+                <svg viewBox="0 0 100 100">
+                  <defs>
+                    <linearGradient id="ringG" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#7DEBAE"/><stop offset="1" stop-color="#3DDC84"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="3.4"/>
+                  <circle class="ring-glow" cx="50" cy="50" r="45" fill="none" stroke="#3DDC84" stroke-width="3.4" stroke-linecap="round" pathLength="100" stroke-dasharray="54 100" data-arc/>
+                  <circle class="ring-arc" cx="50" cy="50" r="45" fill="none" stroke="url(#ringG)" stroke-width="3.4" stroke-linecap="round" pathLength="100" stroke-dasharray="54 100" data-arc/>
+                  <circle class="ring-seek" cx="50" cy="50" r="45" fill="none" stroke="#FFC857" stroke-width="3.4" stroke-linecap="round" pathLength="100" stroke-dasharray="14 100"/>
+                </svg>
+                <div class="ring-center">
+                  <div class="ring-time" data-time>1:12:33</div>
+                  <div class="ring-total">из 2:14:05</div>
+                </div>
+              </div>
+              <div class="status" data-status><i></i><span>Синхронизировано</span></div>
+              <div class="eq"><i style="height:6px"></i><i style="height:10px"></i><i style="height:15px"></i><i style="height:11px"></i><i style="height:19px"></i><i style="height:24px"></i><i style="height:16px"></i><i style="height:21px"></i><i style="height:24px"></i><i style="height:17px"></i><i style="height:12px"></i><i style="height:20px"></i><i style="height:15px"></i><i style="height:9px"></i><i style="height:14px"></i><i style="height:19px"></i><i style="height:11px"></i><i style="height:7px"></i></div>
+              <div class="eq-label">Голос играет в наушниках</div>
+            </div>
+            <div class="shift glass">
               <span>Сдвиг голоса</span>
               <span class="shift-ctl"><b>−</b>+0,15 с<b>+</b></span>
             </div>
             <div class="again">Найти место заново</div>
+            <div class="balance">Осталось 8 ч 40 мин</div>
           </div>
         </div>
       </div>
@@ -134,7 +123,7 @@
         <li class="step">
           <span class="step-n" aria-hidden="true">3</span>
           <h3>Слушайте в наушниках</h3>
-          <p>Если копия в кинотеатре идёт чуть быстрее или из неё вырезали сцену, Синхрон это заметит и подстроится сам. Перематывать ничего не нужно.</p>
+          <p>Если копия в кинотеатре идёт чуть быстрее или из неё вырезали сцену, SyncDub это заметит и подстроится сам. Перематывать ничего не нужно.</p>
         </li>
       </ol>
     </div>
@@ -159,23 +148,23 @@
             </a>
             <!-- TODO: заменить на ссылку Google Play после публикации -->
             <a class="store" href="#googleplay">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#5BE49B" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#FFB547" d="m16.9 8.5-3.5 3.5 3.5 3.5 3.9-2.2c1-.6 1-2 0-2.6l-3.9-2.2z"/><path fill="#FF7A3D" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.9-6.6-3.5-3.5z"/><path fill="#F4F1EC" d="M13.4 12 16.9 8.5 5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#3DDC84" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#FFB15C" d="m16.9 8.5-3.5 3.5 3.5 3.5 3.9-2.2c1-.6 1-2 0-2.6l-3.9-2.2z"/><path fill="#FF8A2A" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.9-6.6-3.5-3.5z"/><path fill="#F3F5F9" d="M13.4 12 16.9 8.5 5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12z"/></svg>
               <span><small>Доступно в</small><b>Google Play</b></span>
             </a>
           </div>
-          <a class="apk" href="https://github.com/icedvl/sinhron/releases/latest/download/Sinhron-android.apk">APK для Android, если Google Play недоступен</a>
+          <a class="apk" href="https://github.com/icedvl/syncdub/releases/latest/download/SyncDub-android.apk">APK для Android, если Google Play недоступен</a>
         </div>
         <div class="panel">
           <h3>Упаковщик для компьютера</h3>
           <p>Перетащите файл фильма в окно. Упаковщик подготовит его и отправит на телефон, если на телефоне открыто приложение и оба устройства в одной сети Wi‑Fi.</p>
           <ul class="os">
-            <li><a href="https://github.com/icedvl/sinhron/releases/latest/download/Sinhron-Packer-mac.zip">
+            <li><a href="https://github.com/icedvl/syncdub/releases/latest/download/SyncDub-Packer-mac.zip">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.73c-.03-2.67 2.18-3.96 2.28-4.02-1.24-1.82-3.18-2.07-3.87-2.1-1.65-.17-3.21.97-4.05.97-.83 0-2.12-.94-3.49-.92-1.8.03-3.45 1.04-4.38 2.65-1.87 3.24-.48 8.03 1.34 10.66.89 1.29 1.95 2.73 3.35 2.68 1.34-.05 1.85-.87 3.47-.87 1.62 0 2.08.87 3.5.84 1.44-.03 2.36-1.31 3.24-2.6 1.02-1.49 1.44-2.94 1.47-3.01-.03-.02-2.82-1.08-2.86-4.28zM13.7 4.88c.74-.9 1.24-2.14 1.1-3.38-1.07.04-2.36.71-3.12 1.6-.68.79-1.28 2.05-1.12 3.27 1.19.09 2.41-.61 3.14-1.49z"/></svg>
               <b>macOS</b><small>.zip</small></a></li>
-            <li><a href="https://github.com/icedvl/sinhron/releases/latest/download/Sinhron-Packer-windows-x64.zip">
+            <li><a href="https://github.com/icedvl/syncdub/releases/latest/download/SyncDub-Packer-windows-x64.zip">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.1 10.4 4v7.4H3V5.1zm8.4-1.2L21 2.5v8.9h-9.6V3.9zM3 12.6h7.4V20L3 18.9v-6.3zm8.4 0H21v8.9l-9.6-1.4v-7.5z"/></svg>
               <b>Windows</b><small>64-бит, .zip</small></a></li>
-            <li><a href="https://github.com/icedvl/sinhron/releases/latest/download/Sinhron-Packer-linux-x64.tar.gz">
+            <li><a href="https://github.com/icedvl/syncdub/releases/latest/download/SyncDub-Packer-linux-x64.tar.gz">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6c-2.5 0-3.8 2.1-3.8 4.6 0 1.6-.6 2.7-1.6 4.2-1.2 1.9-2 3.9-1.5 5.9.4 1.6 1.9 2.8 3.4 3.2 1.1.3 2.2.3 3.5.3s2.4 0 3.5-.3c1.5-.4 3-1.6 3.4-3.2.5-2-.3-4-1.5-5.9-1-1.5-1.6-2.6-1.6-4.2 0-2.5-1.3-4.6-3.8-4.6z"/><path d="M9.6 12.4c-.8 1.3-1.2 2.6-1.2 3.9 0 1.9 1.6 3.1 3.6 3.1s3.6-1.2 3.6-3.1c0-1.3-.4-2.6-1.2-3.9"/><circle cx="10.4" cy="7.3" r=".6" fill="currentColor"/><circle cx="13.6" cy="7.3" r=".6" fill="currentColor"/><path d="M10.9 9.3h2.2L12 10.4z" fill="currentColor"/></svg>
               <b>Linux</b><small>64-бит, .tar.gz</small></a></li>
           </ul>
@@ -209,7 +198,7 @@
             <h4 id="g-phone">Вариант 1. Прямо на телефоне</h4>
             <ol>
               <li>Скачайте файл фильма на телефон.</li>
-              <li>Откройте Синхрон и нажмите <span class="ui">Добавить фильм</span>.</li>
+              <li>Откройте SyncDub и нажмите <span class="ui">Добавить фильм</span>.</li>
               <li>Выберите видеофайл. Проверьте дорожки, если приложение спросит.</li>
               <li>Дождитесь обработки. Двухчасовой фильм готовится несколько минут. Держите приложение открытым, пока идёт обработка.</li>
             </ol>
@@ -219,7 +208,7 @@
             <p>Удобно, если фильм уже лежит на компьютере или на телефоне мало места.</p>
             <ol>
               <li>Установите упаковщик для <a href="#download">macOS, Windows или Linux</a>.</li>
-              <li>Откройте Синхрон на телефоне. Телефон и компьютер должны быть в одной сети Wi‑Fi.</li>
+              <li>Откройте SyncDub на телефоне. Телефон и компьютер должны быть в одной сети Wi‑Fi.</li>
               <li>Перетащите файл фильма в окно упаковщика.</li>
               <li>Упаковщик подготовит фильм и сам отправит его на телефон. Фильм появится в списке.</li>
             </ol>
@@ -231,7 +220,7 @@
             <ol>
               <li><strong>Наденьте наушники.</strong> Хватит и одного, второй можно отдать спутнику.</li>
               <li><strong>Откройте фильм и нажмите <span class="ui">Старт</span>.</strong> Можно ещё во время рекламы: приложение дождётся начала фильма, найдёт место и включит голос.</li>
-              <li><strong>Заблокируйте экран.</strong> Синхрон продолжит играть, а свет от телефона не будет мешать соседям.</li>
+              <li><strong>Заблокируйте экран.</strong> SyncDub продолжит играть, а свет от телефона не будет мешать соседям.</li>
             </ol>
             <h4>Если голос стабильно спешит или опаздывает</h4>
             <p>Обычно дело в беспроводных наушниках: Bluetooth добавляет небольшую задержку звука. Откройте <span class="ui">Сдвиг голоса</span> и подвиньте голос на долю секунды, пока губы и речь не совпадут. Приложение запомнит этот сдвиг.</p>
@@ -246,7 +235,7 @@
               <li><strong>Место в зале.</strong> Лучше середина зала. Вплотную к колонкам микрофон слышит фильм хуже.</li>
               <li><strong>Наушники.</strong> Проводные почти не дают задержки. Беспроводные тоже работают, просто один раз настройте сдвиг голоса.</li>
               <li><strong>Заряд.</strong> Приходите с телефоном, заряженным хотя бы на 40%.</li>
-              <li><strong>Проверка дома.</strong> Перед первым походом включите фильм на телевизоре или ноутбуке и запустите Синхрон. Заодно подберёте сдвиг для своих наушников.</li>
+              <li><strong>Проверка дома.</strong> Перед первым походом включите фильм на телевизоре или ноутбуке и запустите SyncDub. Заодно подберёте сдвиг для своих наушников.</li>
             </ul>
           </section>
         </div>
@@ -287,8 +276,8 @@
         <details>
           <summary>Это законно? Приложение что-то записывает?</summary>
           <div class="a">
-            <p>Синхрон работает как обычный плеер: он воспроизводит файл, который вы добавили сами, и только вам в наушники. Он ничего не записывает и никуда не передаёт. Звук из зала обрабатывается на телефоне в реальном времени и сразу забывается.</p>
-            <p>У Синхрона нет серверов, аккаунтов и аналитики, данные отправлять некуда. Пользуйтесь файлами, которые вы вправе смотреть.</p>
+            <p>SyncDub работает как обычный плеер: он воспроизводит файл, который вы добавили сами, и только вам в наушники. Он ничего не записывает и никуда не передаёт. Звук из зала обрабатывается на телефоне в реальном времени и сразу забывается.</p>
+            <p>У SyncDub нет серверов, аккаунтов и аналитики, данные отправлять некуда. Пользуйтесь файлами, которые вы вправе смотреть.</p>
           </div>
         </details>
         <details>
@@ -322,6 +311,7 @@
   <!-- ======== Closing ======== -->
   <section class="block closing">
     <div class="wrap">
+      <img class="closing-icon app-icon" src="assets/icon-256.png" alt="" width="64" height="64" loading="lazy">
       <h2>Первые три часа бесплатно</h2>
       <p>Скачайте приложение и возьмите его на ближайший сеанс.</p>
       <div class="stores">
@@ -332,7 +322,7 @@
         </a>
         <!-- TODO: заменить на ссылку Google Play после публикации -->
         <a class="store" href="#googleplay">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#5BE49B" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#FFB547" d="m16.9 8.5-3.5 3.5 3.5 3.5 3.9-2.2c1-.6 1-2 0-2.6l-3.9-2.2z"/><path fill="#FF7A3D" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.9-6.6-3.5-3.5z"/><path fill="#F4F1EC" d="M13.4 12 16.9 8.5 5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12z"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#3DDC84" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#FFB15C" d="m16.9 8.5-3.5 3.5 3.5 3.5 3.9-2.2c1-.6 1-2 0-2.6l-3.9-2.2z"/><path fill="#FF8A2A" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.9-6.6-3.5-3.5z"/><path fill="#F3F5F9" d="M13.4 12 16.9 8.5 5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12z"/></svg>
           <span><small>Доступно в</small><b>Google Play</b></span>
         </a>
       </div>
@@ -342,7 +332,7 @@
 
 <footer class="foot">
   <div class="wrap">
-    <span>© <span data-year>2026</span> Синхрон</span>
+    <span class="foot-brand"><img class="app-icon" src="assets/icon-256.png" alt="" width="22" height="22" loading="lazy">© <span data-year>2026</span> SyncDub</span>
     <nav aria-label="Документы">
       <a href="#guide">Инструкция</a>
       <a href="support.html">Поддержка</a>
@@ -351,6 +341,6 @@
   </div>
 </footer>
 
-<script src="assets/main.js?v=2" defer></script>
+<script src="assets/main.js?v=3" defer></script>
 </body>
 </html>

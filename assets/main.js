@@ -53,7 +53,7 @@
     x0 = 0;
     if (copy && W > 900) {
       const c = copy.getBoundingClientRect();
-      x0 = Math.max(0, Math.min(c.right - r.left - 100, mx - 320));
+      x0 = Math.max(0, Math.min(c.right - r.left + 16, mx - 200));
     }
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
   }

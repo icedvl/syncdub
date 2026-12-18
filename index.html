@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SyncDub: русский дубляж в любом кинотеатре</title>
 <meta name="description" content="Смотрите фильмы в местном кинотеатре за границей и слушайте русский дубляж в наушниках. Телефон слышит зал и сам держит дорожку в синхроне с экраном.">
-<meta name="theme-color" content="#0D1220">
+<meta name="theme-color" content="#F5F6F6">
 <link rel="icon" href="assets/favicon-64.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="canonical" href="https://syncdub.app/">
@@ -19,7 +19,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/style.css?v=3">
+<link rel="stylesheet" href="assets/style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
@@ -42,10 +42,11 @@
   <section class="hero" id="top">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <img class="hero-icon" src="assets/icon-512.png" alt="" width="100" height="100">
+        <p class="pill"><i aria-hidden="true"></i>SyncDub · дубляж в наушниках</p>
         <h1>Русский дубляж в&nbsp;любом кинотеатре</h1>
         <p class="lead">Сеанс идёт на английском, а у вас в наушниках русская дорожка. Телефон слушает зал и сам подгоняет её под то, что на экране. Хватит и одного наушника, второй можно отдать спутнику.</p>
-        <div class="stores">
+        <div class="cta">
+          <a class="btn btn-accent btn-lg" href="#download">Скачать</a>
           <!-- TODO: заменить на ссылку App Store после публикации -->
           <a class="store" href="#appstore">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.73c-.03-2.67 2.18-3.96 2.28-4.02-1.24-1.82-3.18-2.07-3.87-2.1-1.65-.17-3.21.97-4.05.97-.83 0-2.12-.94-3.49-.92-1.8.03-3.45 1.04-4.38 2.65-1.87 3.24-.48 8.03 1.34 10.66.89 1.29 1.95 2.73 3.35 2.68 1.34-.05 1.85-.87 3.47-.87 1.62 0 2.08.87 3.5.84 1.44-.03 2.36-1.31 3.24-2.6 1.02-1.49 1.44-2.94 1.47-3.01-.03-.02-2.82-1.08-2.86-4.28zM13.7 4.88c.74-.9 1.24-2.14 1.1-3.38-1.07.04-2.36.71-3.12 1.6-.68.79-1.28 2.05-1.12 3.27 1.19.09 2.41-.61 3.14-1.49z"/></svg>
@@ -61,42 +62,60 @@
       </div>
 
       <div class="hero-visual">
-        <div class="phone" role="img" aria-label="Экран приложения: фильм синхронизирован, позиция 1:12:33">
-          <div class="screen" aria-hidden="true">
-            <div class="island"></div>
-            <div class="app-bar">
-              <span class="app-back"><svg viewBox="0 0 12 12" fill="none" stroke="#F3F5F9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 2.5 4 6l3.5 3.5"/></svg></span>
-              <span><span class="app-title">Вечерний сеанс</span><span class="app-sub">Русская дорожка · дубляж</span></span>
-            </div>
-            <div class="m-card glass">
+        <div class="stage">
+          <div class="bloom bloom-g" aria-hidden="true"></div>
+          <div class="bloom bloom-a" aria-hidden="true"></div>
+          <img class="earbud" src="assets/hero-earbud.jpg" alt="" width="1400" height="1400" fetchpriority="high">
+          <div class="phone" role="img" aria-label="Экран приложения во время сеанса: фильм синхронизирован, позиция 1:12:34, осталось 3 часа">
+            <div class="screen" aria-hidden="true">
+              <div class="aurora"><i class="r1"></i><i class="r3"></i><i class="r2"></i></div>
+              <div class="sbar">
+                <span>19:41</span>
+                <span class="island"></span>
+                <span class="sicons">
+                  <svg viewBox="0 0 17 11" fill="#fff"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+                  <svg viewBox="0 0 25 12" fill="none"><rect x=".5" y=".5" width="21" height="11" rx="3.5" stroke="#fff" stroke-opacity=".45"/><rect x="2" y="2" width="16" height="8" rx="2" fill="#fff"/><path d="M23 4v4c.8-.3 1.3-1.1 1.3-2S23.8 4.3 23 4z" fill="#fff" fill-opacity=".45"/></svg>
+                </span>
+              </div>
+              <div class="app-head">
+                <span class="app-title">Сеанс</span>
+                <span class="chip dglass"><i></i>Осталось 3 ч</span>
+              </div>
               <div class="ring">
                 <svg viewBox="0 0 100 100">
                   <defs>
                     <linearGradient id="ringG" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0" stop-color="#7DEBAE"/><stop offset="1" stop-color="#3DDC84"/>
+                      <stop offset="0" stop-color="#A6F5C8"/><stop offset=".5" stop-color="#3DDC84"/><stop offset="1" stop-color="#2BC774"/>
                     </linearGradient>
                   </defs>
-                  <circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="3.4"/>
-                  <circle class="ring-glow" cx="50" cy="50" r="45" fill="none" stroke="#3DDC84" stroke-width="3.4" stroke-linecap="round" pathLength="100" stroke-dasharray="54 100" data-arc/>
-                  <circle class="ring-arc" cx="50" cy="50" r="45" fill="none" stroke="url(#ringG)" stroke-width="3.4" stroke-linecap="round" pathLength="100" stroke-dasharray="54 100" data-arc/>
-                  <circle class="ring-seek" cx="50" cy="50" r="45" fill="none" stroke="#FFC857" stroke-width="3.4" stroke-linecap="round" pathLength="100" stroke-dasharray="14 100"/>
+                  <circle cx="50" cy="50" r="44" fill="none" stroke="rgba(61,220,132,.13)" stroke-width="5.5"/>
+                  <circle class="ring-glow" cx="50" cy="50" r="44" fill="none" stroke="#3DDC84" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="54 100" data-arc/>
+                  <circle class="ring-arc" cx="50" cy="50" r="44" fill="none" stroke="url(#ringG)" stroke-width="5.5" stroke-linecap="round" pathLength="100" stroke-dasharray="54 100" data-arc/>
+                  <circle class="ring-seek" cx="50" cy="50" r="44" fill="none" stroke="#FFC857" stroke-width="5.5" stroke-linecap="round" pathLength="100" stroke-dasharray="14 100"/>
                 </svg>
                 <div class="ring-center">
-                  <div class="ring-time" data-time>1:12:33</div>
-                  <div class="ring-total">из 2:14:05</div>
+                  <div class="ring-time" data-time>1:12:34</div>
+                  <div class="status" data-status>
+                    <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#3DDC84"/><path d="m4.6 8.2 2.2 2.2 4.6-4.7" fill="none" stroke="#062414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <i class="dot"></i><span>Синхронизировано</span>
+                  </div>
                 </div>
               </div>
-              <div class="status" data-status><i></i><span>Синхронизировано</span></div>
-              <div class="eq"><i style="height:6px"></i><i style="height:10px"></i><i style="height:15px"></i><i style="height:11px"></i><i style="height:19px"></i><i style="height:24px"></i><i style="height:16px"></i><i style="height:21px"></i><i style="height:24px"></i><i style="height:17px"></i><i style="height:12px"></i><i style="height:20px"></i><i style="height:15px"></i><i style="height:9px"></i><i style="height:14px"></i><i style="height:19px"></i><i style="height:11px"></i><i style="height:7px"></i></div>
-              <div class="eq-label">Голос играет в наушниках</div>
+              <div class="shift dglass">
+                <span class="shift-label">Сдвиг голоса</span>
+                <div class="shift-row"><b class="dglass">−</b><span class="shift-val">+0,15 с</span><b class="dglass">+</b></div>
+                <div class="slider"><i></i></div>
+              </div>
+              <div class="again">Найти место заново</div>
+              <div class="hint">Голос играет в наушниках</div>
+              <div class="home-ind"></div>
             </div>
-            <div class="shift glass">
-              <span>Сдвиг голоса</span>
-              <span class="shift-ctl"><b>−</b>+0,15 с<b>+</b></span>
-            </div>
-            <div class="again">Найти место заново</div>
-            <div class="balance">Осталось 8 ч 40 мин</div>
           </div>
+          <span class="bubble b1" aria-hidden="true"></span>
+          <span class="bubble b2" aria-hidden="true"></span>
+          <span class="bubble b3" aria-hidden="true"></span>
+          <span class="bubble b4" aria-hidden="true"></span>
+          <span class="bubble b5" aria-hidden="true"></span>
         </div>
       </div>
     </div>
@@ -104,6 +123,8 @@
 
   <!-- ======== How ======== -->
   <section class="block" id="how">
+    <div class="bloom bloom-g" aria-hidden="true"></div>
+    <div class="bloom bloom-a" aria-hidden="true"></div>
     <div class="wrap">
       <div class="section-head">
         <h2>Как это работает</h2>
@@ -131,6 +152,8 @@
 
   <!-- ======== Download ======== -->
   <section class="block" id="download">
+    <div class="bloom bloom-g" aria-hidden="true"></div>
+    <div class="bloom bloom-a" aria-hidden="true"></div>
     <div class="wrap">
       <div class="section-head">
         <h2>Скачать</h2>
@@ -175,6 +198,8 @@
 
   <!-- ======== Guide ======== -->
   <section class="block" id="guide">
+    <div class="bloom bloom-g" aria-hidden="true"></div>
+    <div class="bloom bloom-a" aria-hidden="true"></div>
     <div class="wrap">
       <div class="section-head">
         <h2>Инструкция</h2>
@@ -188,7 +213,7 @@
           <a href="#g-cinema">В кинотеатре</a>
           <a href="#g-tips">Советы</a>
         </nav>
-        <div class="doc">
+        <div class="doc doc-card">
           <section id="g-file">
             <h3>Подготовка файла</h3>
             <p>Вам понадобится видеофайл фильма, в котором есть <strong>две звуковые дорожки: русская и оригинальная</strong> (обычно английская). Русскую вы будете слушать. Оригинальная нужна, чтобы телефон узнавал фильм: в зале он слышит именно её и сравнивает с той, что в файле.</p>
@@ -245,19 +270,21 @@
 
   <!-- ======== Price ======== -->
   <section class="block" id="price">
+    <div class="bloom bloom-g" aria-hidden="true"></div>
+    <div class="bloom bloom-a" aria-hidden="true"></div>
     <div class="wrap">
       <div class="section-head">
         <h2>Цена</h2>
         <p>Подписки нет, регистрироваться не нужно.</p>
       </div>
       <div class="price">
-        <div>
+        <div class="price-card">
           <div class="price-amount">3 часа</div>
           <div class="price-what">Бесплатно</div>
           <p>Хватит на один фильм в зале, чтобы понять, удобно ли вам.</p>
         </div>
-        <div>
-          <div class="price-amount accent">$1.99</div>
+        <div class="price-card paid">
+          <div class="price-amount">$1.99</div>
           <div class="price-what">10 часов</div>
           <p>Разовая покупка, примерно пять фильмов. Когда часы закончатся, можно купить ещё.</p>
         </div>
@@ -268,6 +295,7 @@
 
   <!-- ======== FAQ ======== -->
   <section class="block" id="faq">
+    <div class="bloom bloom-g" aria-hidden="true"></div>
     <div class="wrap">
       <div class="section-head">
         <h2>Вопросы</h2>
@@ -311,7 +339,9 @@
   <!-- ======== Closing ======== -->
   <section class="block closing">
     <div class="wrap">
-      <img class="closing-icon app-icon" src="assets/icon-256.png" alt="" width="64" height="64" loading="lazy">
+     <div class="closing-card">
+      <div class="aurora" aria-hidden="true"><i class="r1"></i><i class="r3"></i><i class="r2"></i></div>
+      <img class="closing-icon" src="assets/icon-256.png" alt="" width="72" height="72" loading="lazy">
       <h2>Первые три часа бесплатно</h2>
       <p>Скачайте приложение и возьмите его на ближайший сеанс.</p>
       <div class="stores">
@@ -326,6 +356,7 @@
           <span><small>Доступно в</small><b>Google Play</b></span>
         </a>
       </div>
+     </div>
     </div>
   </section>
 </main>
@@ -341,6 +372,6 @@
   </div>
 </footer>
 
-<script src="assets/main.js?v=3" defer></script>
+<script src="assets/main.js?v=4" defer></script>
 </body>
 </html>

@@ -6,7 +6,11 @@
   // Граница у шапки после прокрутки
   const top = document.querySelector('.top');
   if (top) {
-    const onScroll = () => top.classList.toggle('scrolled', window.scrollY > 8);
+    const onScroll = () => {
+      const scrolled = window.scrollY > 8;
+      top.classList.toggle('scrolled', scrolled);
+      top.classList.toggle('at-top', !scrolled);
+    };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
   }
@@ -35,11 +39,11 @@
   const timeEl = phone.querySelector('[data-time]');
   const arcs = [...phone.querySelectorAll('[data-arc]')];
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const PROGRESS = 54; // позиция 1:12:33 из 2:14:05, в процентах
+  const PROGRESS = 54; // позиция 1:12:34 из 2:14:05, в процентах
 
   const setStatus = synced => {
     phone.classList.toggle('searching', !synced);
-    hero?.classList.toggle('synced', synced);
+    hero?.classList.toggle('searching', !synced);
     if (statusText) statusText.textContent = synced ? 'Синхронизировано' : 'Ищу место в фильме…';
     arcs.forEach(a => a.setAttribute('stroke-dasharray', `${synced ? PROGRESS : 0} 100`));
   };
@@ -53,7 +57,7 @@
 
   // Таймер на экране телефона идёт, как в настоящем сеансе
   if (timeEl && !reduce) {
-    let sec = 1 * 3600 + 12 * 60 + 33;
+    let sec = 1 * 3600 + 12 * 60 + 34;
     const fmt = s => `${Math.floor(s / 3600)}:${String(Math.floor(s / 60) % 60).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
     setInterval(() => {
       if (phone.classList.contains('searching')) return;

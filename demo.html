@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Демо: SyncDub</title>
 <meta name="description" content="Попробуйте SyncDub дома: включите демо-фильм и нажмите «Старт» в приложении.">
-<meta name="theme-color" content="#0D1220">
+<meta name="theme-color" content="#F5F6F6">
 <link rel="icon" href="assets/favicon-64.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:title" content="SyncDub: демо">
 <meta property="og:url" content="https://syncdub.app/demo.html">
 <meta property="og:image" content="https://syncdub.app/assets/og.png">
-<link rel="stylesheet" href="assets/style.css?v=3">
+<link rel="stylesheet" href="assets/style.css?v=4">
 </head>
 <body>
 <header class="top">
@@ -26,15 +26,19 @@
 </header>
 
 <main class="page">
+  <div class="bloom bloom-g" aria-hidden="true"></div>
+  <div class="bloom bloom-a" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="doc">
+    <div class="page-head">
       <h1>Попробуйте дома</h1>
       <p class="lead">В приложении уже есть короткий ролик «Маяк». Включите это видео со звуком на компьютере или телевизоре. На телефоне откройте «Маяк (демо)», наденьте наушник и нажмите «Старт». Примерно через 10 секунд в наушнике зазвучит русская озвучка в такт с видео.</p>
+    </div>
+    <div class="video-card glass">
       <video controls playsinline preload="metadata" poster="assets/og.png">
         <source src="assets/demo-en.mp4" type="video/mp4">
       </video>
-      <p class="muted demo-en">Try it at home: play this video with sound, open “Маяк (демо)” in the app, put in an earbud (one is enough) and press Start. In about 10 seconds the Russian voice-over will play in sync with the video.</p>
     </div>
+    <p class="muted demo-en">Try it at home: play this video with sound, open “Маяк (демо)” in the app, put in an earbud (one is enough) and press Start. In about 10 seconds the Russian voice-over will play in sync with the video.</p>
   </div>
 </main>
 
@@ -48,6 +52,6 @@
     </nav>
   </div>
 </footer>
-<script src="assets/main.js?v=3" defer></script>
+<script src="assets/main.js?v=4" defer></script>
 </body>
 </html>

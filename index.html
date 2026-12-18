@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Синхрон: русский дубляж в любом кинотеатре</title>
+<meta name="description" content="Смотрите фильмы в местном кинотеатре за границей и слушайте русский дубляж в наушниках. Телефон слышит зал и сам держит дорожку в синхроне с экраном.">
+<meta name="theme-color" content="#0A0A0F">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<!-- TODO: когда будет домен, заменить относительные пути в og:url и og:image на абсолютные -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Синхрон">
+<meta property="og:title" content="Синхрон: русский дубляж в любом кинотеатре">
+<meta property="og:description" content="Телефон слышит зал и сам держит русскую дорожку в синхроне с фильмом на экране. Вы слушаете её в наушниках.">
+<meta property="og:image" content="assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Синхрон, в начало"><img src="assets/icon-256.png" alt="" width="32" height="32">Синхрон</a>
+    <nav class="nav" aria-label="Разделы">
+      <a class="nav-link" href="#how">Как это работает</a>
+      <a class="nav-link" href="#guide">Инструкция</a>
+      <a class="nav-link" href="#price">Цена</a>
+      <a class="nav-link" href="#faq">Вопросы</a>
+      <a class="btn btn-accent" href="#download">Скачать</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ======== Hero ======== -->
+  <section class="hero" id="top">
+    <svg class="hero-waves" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="wWhite" x1="0" x2="1" y1="0" y2="0">
+          <stop offset="0" stop-color="#F4F1EC" stop-opacity="0"/>
+          <stop offset=".35" stop-color="#F4F1EC" stop-opacity=".55"/>
+          <stop offset="1" stop-color="#F4F1EC" stop-opacity=".9"/>
+        </linearGradient>
+        <linearGradient id="wAmber" x1="0" x2="1" y1="0" y2="0">
+          <stop offset="0" stop-color="#FFB547" stop-opacity="0"/>
+          <stop offset=".3" stop-color="#FFB547" stop-opacity=".8"/>
+          <stop offset=".65" stop-color="#FF9A3F" stop-opacity="1"/>
+          <stop offset="1" stop-color="#FF7A3D" stop-opacity="0"/>
+        </linearGradient>
+        <filter id="wGlow" x="-10%" y="-200%" width="120%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
+      </defs>
+      <path class="w-glow" fill="none" stroke="#FF8A3D" stroke-width="6" stroke-opacity=".45" filter="url(#wGlow)"/>
+      <path class="w-white" fill="none" stroke="url(#wWhite)" stroke-width="2" stroke-linecap="round"/>
+      <path class="w-amber" fill="none" stroke="url(#wAmber)" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="lockup"><img src="assets/icon-256.png" alt="" width="52" height="52"><span>Синхрон</span></div>
+        <h1>Русский дубляж в любом кинотеатре</h1>
+        <p class="lead">Идите на сеанс на английском, а фильм слушайте по-русски. Телефон слышит зал и сам держит русскую дорожку вровень с экраном. Вам остаётся надеть наушники.</p>
+        <div class="stores">
+          <!-- TODO: заменить на ссылку App Store после публикации -->
+          <a class="store" href="#appstore">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.73c-.03-2.67 2.18-3.96 2.28-4.02-1.24-1.82-3.18-2.07-3.87-2.1-1.65-.17-3.21.97-4.05.97-.83 0-2.12-.94-3.49-.92-1.8.03-3.45 1.04-4.38 2.65-1.87 3.24-.48 8.03 1.34 10.66.89 1.29 1.95 2.73 3.35 2.68 1.34-.05 1.85-.87 3.47-.87 1.62 0 2.08.87 3.5.84 1.44-.03 2.36-1.31 3.24-2.6 1.02-1.49 1.44-2.94 1.47-3.01-.03-.02-2.82-1.08-2.86-4.28zM13.7 4.88c.74-.9 1.24-2.14 1.1-3.38-1.07.04-2.36.71-3.12 1.6-.68.79-1.28 2.05-1.12 3.27 1.19.09 2.41-.61 3.14-1.49z"/></svg>
+            <span><small>Загрузите в</small><b>App Store</b></span>
+          </a>
+          <!-- TODO: заменить на ссылку Google Play после публикации -->
+          <a class="store" href="#googleplay">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#5BE49B" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#FFB547" d="m16.9 8.5-3.5 3.5 3.5 3.5 3.9-2.2c1-.6 1-2 0-2.6l-3.9-2.2z"/><path fill="#FF7A3D" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.9-6.6-3.5-3.5z"/><path fill="#F4F1EC" d="M13.4 12 16.9 8.5 5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12z"/></svg>
+            <span><small>Доступно в</small><b>Google Play</b></span>
+          </a>
+        </div>
+        <ul class="facts">
+          <li>Находит место в фильме примерно за 10 секунд</li>
+          <li>Работает с заблокированным экраном</li>
+          <li>Звук из зала не покидает телефон</li>
+        </ul>
+        <p class="muted" style="margin-top:14px"><a href="demo.html">Попробовать дома на демо-фильме →</a></p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="phone" role="img" aria-label="Экран приложения: фильм синхронизирован, позиция 1:12:33">
+          <div class="screen" aria-hidden="true">
+            <div class="island"></div>
+            <div class="app-title">Вечерний сеанс</div>
+            <div class="app-sub">Русская дорожка</div>
+            <div class="ring">
+              <svg viewBox="0 0 100 100">
+                <defs>
+                  <linearGradient id="ringG" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#FFB547"/><stop offset="1" stop-color="#FF7A3D"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="50" cy="50" r="45" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="3.2"/>
+                <circle class="ring-arc" cx="50" cy="50" r="45" fill="none" stroke="url(#ringG)" stroke-width="3.2" stroke-linecap="round" pathLength="100" stroke-dasharray="54 100"/>
+              </svg>
+              <div class="ring-center">
+                <div class="ring-time" data-time>1:12:33</div>
+                <div class="ring-total">из 2:14:05</div>
+              </div>
+            </div>
+            <div class="status" data-status><i></i><span>Синхронизировано</span></div>
+            <div class="eq"><i style="height:6px"></i><i style="height:10px"></i><i style="height:16px"></i><i style="height:12px"></i><i style="height:22px"></i><i style="height:28px"></i><i style="height:18px"></i><i style="height:24px"></i><i style="height:30px"></i><i style="height:20px"></i><i style="height:14px"></i><i style="height:24px"></i><i style="height:18px"></i><i style="height:10px"></i><i style="height:16px"></i><i style="height:22px"></i><i style="height:12px"></i><i style="height:8px"></i><i style="height:14px"></i><i style="height:6px"></i></div>
+            <div class="eq-label">Голос играет в наушниках</div>
+            <div class="shift">
+              <span>Сдвиг голоса</span>
+              <span class="shift-ctl"><b>−</b>+0,15 с<b>+</b></span>
+            </div>
+            <div class="again">Найти место заново</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== How ======== -->
+  <section class="block" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Как это работает</h2>
+        <p>Подготовка занимает несколько минут дома. В зале нужно нажать одну кнопку.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-n" aria-hidden="true">1</span>
+          <h3>Добавьте фильм</h3>
+          <p>Нужен видеофайл фильма с русской и оригинальной звуковыми дорожками. Выберите его прямо в приложении на телефоне или перетащите в упаковщик на компьютере: он сам отправит фильм на телефон по Wi‑Fi.</p>
+        </li>
+        <li class="step">
+          <span class="step-n" aria-hidden="true">2</span>
+          <h3>В зале нажмите «Старт»</h3>
+          <p>Можно ещё во время рекламы. Приложение слушает зал и примерно за 10 секунд понимает, какой момент фильма сейчас на экране.</p>
+        </li>
+        <li class="step">
+          <span class="step-n" aria-hidden="true">3</span>
+          <h3>Слушайте в наушниках</h3>
+          <p>Дальше Синхрон сам подстраивается, если копия в кинотеатре идёт чуть быстрее или из неё вырезали сцену. Телефон можно заблокировать и убрать в карман.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ======== Download ======== -->
+  <section class="block" id="download">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Скачать</h2>
+        <p>Главное приложение живёт на телефоне. Программа для компьютера нужна, только если вам удобнее готовить фильмы на нём.</p>
+      </div>
+      <div class="dl">
+        <div class="panel">
+          <h3>Телефон</h3>
+          <p>Добавляет фильмы, слушает зал и играет русскую дорожку. Всё, что нужно в кино.</p>
+          <div class="stores">
+            <!-- TODO: заменить на ссылку App Store после публикации -->
+            <a class="store" href="#appstore">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.73c-.03-2.67 2.18-3.96 2.28-4.02-1.24-1.82-3.18-2.07-3.87-2.1-1.65-.17-3.21.97-4.05.97-.83 0-2.12-.94-3.49-.92-1.8.03-3.45 1.04-4.38 2.65-1.87 3.24-.48 8.03 1.34 10.66.89 1.29 1.95 2.73 3.35 2.68 1.34-.05 1.85-.87 3.47-.87 1.62 0 2.08.87 3.5.84 1.44-.03 2.36-1.31 3.24-2.6 1.02-1.49 1.44-2.94 1.47-3.01-.03-.02-2.82-1.08-2.86-4.28zM13.7 4.88c.74-.9 1.24-2.14 1.1-3.38-1.07.04-2.36.71-3.12 1.6-.68.79-1.28 2.05-1.12 3.27 1.19.09 2.41-.61 3.14-1.49z"/></svg>
+              <span><small>Загрузите в</small><b>App Store</b></span>
+            </a>
+            <!-- TODO: заменить на ссылку Google Play после публикации -->
+            <a class="store" href="#googleplay">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#5BE49B" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#FFB547" d="m16.9 8.5-3.5 3.5 3.5 3.5 3.9-2.2c1-.6 1-2 0-2.6l-3.9-2.2z"/><path fill="#FF7A3D" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.9-6.6-3.5-3.5z"/><path fill="#F4F1EC" d="M13.4 12 16.9 8.5 5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12z"/></svg>
+              <span><small>Доступно в</small><b>Google Play</b></span>
+            </a>
+          </div>
+          <a class="apk" href="https://github.com/icedvl/sinhron/releases/latest/download/Sinhron-android.apk">Или скачайте APK для Android напрямую</a>
+        </div>
+        <div class="panel">
+          <h3>Упаковщик для компьютера</h3>
+          <p>Перетащите файл фильма в окно. Упаковщик подготовит его и отправит на телефон, если на телефоне открыто приложение и оба устройства в одной сети Wi‑Fi.</p>
+          <ul class="os">
+            <li><a href="https://github.com/icedvl/sinhron/releases/latest/download/Sinhron-Packer-mac.zip">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.73c-.03-2.67 2.18-3.96 2.28-4.02-1.24-1.82-3.18-2.07-3.87-2.1-1.65-.17-3.21.97-4.05.97-.83 0-2.12-.94-3.49-.92-1.8.03-3.45 1.04-4.38 2.65-1.87 3.24-.48 8.03 1.34 10.66.89 1.29 1.95 2.73 3.35 2.68 1.34-.05 1.85-.87 3.47-.87 1.62 0 2.08.87 3.5.84 1.44-.03 2.36-1.31 3.24-2.6 1.02-1.49 1.44-2.94 1.47-3.01-.03-.02-2.82-1.08-2.86-4.28zM13.7 4.88c.74-.9 1.24-2.14 1.1-3.38-1.07.04-2.36.71-3.12 1.6-.68.79-1.28 2.05-1.12 3.27 1.19.09 2.41-.61 3.14-1.49z"/></svg>
+              <b>macOS</b><small>.zip</small></a></li>
+            <li><a href="https://github.com/icedvl/sinhron/releases/latest/download/Sinhron-Packer-windows-x64.zip">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.1 10.4 4v7.4H3V5.1zm8.4-1.2L21 2.5v8.9h-9.6V3.9zM3 12.6h7.4V20L3 18.9v-6.3zm8.4 0H21v8.9l-9.6-1.4v-7.5z"/></svg>
+              <b>Windows</b><small>64-бит, .zip</small></a></li>
+            <li><a href="https://github.com/icedvl/sinhron/releases/latest/download/Sinhron-Packer-linux-x64.tar.gz">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6c-2.5 0-3.8 2.1-3.8 4.6 0 1.6-.6 2.7-1.6 4.2-1.2 1.9-2 3.9-1.5 5.9.4 1.6 1.9 2.8 3.4 3.2 1.1.3 2.2.3 3.5.3s2.4 0 3.5-.3c1.5-.4 3-1.6 3.4-3.2.5-2-.3-4-1.5-5.9-1-1.5-1.6-2.6-1.6-4.2 0-2.5-1.3-4.6-3.8-4.6z"/><path d="M9.6 12.4c-.8 1.3-1.2 2.6-1.2 3.9 0 1.9 1.6 3.1 3.6 3.1s3.6-1.2 3.6-3.1c0-1.3-.4-2.6-1.2-3.9"/><circle cx="10.4" cy="7.3" r=".6" fill="currentColor"/><circle cx="13.6" cy="7.3" r=".6" fill="currentColor"/><path d="M10.9 9.3h2.2L12 10.4z" fill="currentColor"/></svg>
+              <b>Linux</b><small>64-бит, .tar.gz</small></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Guide ======== -->
+  <section class="block" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Подробная инструкция</h2>
+        <p>Всё, что стоит знать до первого сеанса. Читать пять минут.</p>
+      </div>
+      <div class="guide">
+        <nav class="toc" aria-label="Разделы инструкции">
+          <a href="#g-file">Подготовка файла</a>
+          <a href="#g-phone">На телефоне</a>
+          <a href="#g-computer">Через компьютер</a>
+          <a href="#g-cinema">В кинотеатре</a>
+          <a href="#g-tips">Советы</a>
+        </nav>
+        <div class="doc">
+          <section id="g-file">
+            <h3>Подготовка файла</h3>
+            <p>Вам понадобится видеофайл фильма, в котором есть <strong>две звуковые дорожки: русская и оригинальная</strong> (обычно английская). Русскую вы будете слушать. Оригинальная нужна, чтобы телефон узнавал фильм: в зале он слышит именно её и сравнивает с той, что в файле.</p>
+            <p>Подойдут привычные форматы, например MKV или MP4. Видео из файла приложению не нужно, оно берёт только звук, поэтому готовый фильм на телефоне занимает заметно меньше места, чем исходник.</p>
+            <p>Приложение само определяет, какая дорожка русская, а какая оригинальная. Если в файле несколько русских дорожек (например, дубляж и закадровый перевод), выберите нужную вручную.</p>
+
+            <h4 id="g-phone">Вариант 1. Прямо на телефоне</h4>
+            <ol>
+              <li>Скачайте файл фильма на телефон.</li>
+              <li>Откройте Синхрон и нажмите <span class="ui">Добавить фильм</span>.</li>
+              <li>Выберите видеофайл. Проверьте дорожки, если приложение спросит.</li>
+              <li>Дождитесь обработки. Двухчасовой фильм готовится несколько минут. Держите приложение открытым, пока идёт обработка.</li>
+            </ol>
+            <p>Когда фильм готов, исходный видеофайл можно удалить: для кино он больше не нужен.</p>
+
+            <h4 id="g-computer">Вариант 2. Через компьютер</h4>
+            <p>Удобно, если фильм уже лежит на компьютере или на телефоне мало места.</p>
+            <ol>
+              <li>Установите упаковщик для <a href="#download">macOS, Windows или Linux</a>.</li>
+              <li>Откройте Синхрон на телефоне. Телефон и компьютер должны быть в одной сети Wi‑Fi.</li>
+              <li>Перетащите файл фильма в окно упаковщика.</li>
+              <li>Упаковщик подготовит фильм и сам отправит его на телефон. Фильм появится в списке.</li>
+            </ol>
+            <div class="note"><strong>Телефон не находится?</strong>Проверьте, что приложение открыто на экране, а не свёрнуто, и что телефон не подключён к гостевой сети, где устройства не видят друг друга. При первом запуске телефон спросит разрешение на доступ к локальной сети: его нужно дать.</div>
+          </section>
+
+          <section id="g-cinema">
+            <h3>В кинотеатре</h3>
+            <ol>
+              <li><strong>Наденьте наушники.</strong> Если смотрите вдвоём, возьмите по одному: одного телефона хватает на двоих.</li>
+              <li><strong>Откройте фильм и нажмите <span class="ui">Старт</span>.</strong> Можно сразу, во время рекламы и трейлеров. Приложение будет ждать, а когда начнётся фильм, само найдёт место и включит голос.</li>
+              <li><strong>Заблокируйте экран.</strong> Синхрон продолжит работать, а соседи не будут видеть свет от телефона.</li>
+            </ol>
+            <h4>Если голос стабильно спешит или опаздывает</h4>
+            <p>Обычно дело в беспроводных наушниках: Bluetooth добавляет небольшую задержку звука. Откройте <span class="ui">Сдвиг голоса</span> и подвиньте голос на долю секунды, пока губы и речь не совпадут. Приложение запомнит этот сдвиг.</p>
+            <h4>Если что-то пошло не так</h4>
+            <p>Нажмите <span class="ui">Найти место заново</span>. Приложение снова послушает зал и найдёт текущий момент. Лучше делать это, когда на экране говорят или играет музыка: в тишине узнавать фильм не по чему, и поиск займёт больше времени.</p>
+          </section>
+
+          <section id="g-tips">
+            <h3>Советы</h3>
+            <ul>
+              <li><strong>Тихие сцены.</strong> Когда в зале тишина, приложение просто продолжает играть дорожку с прежней скоростью. Как только звук вернётся, оно сверится с фильмом снова.</li>
+              <li><strong>Место в зале.</strong> Не садитесь вплотную к колонкам: так микрофон слышит фильм чище. Середина зала подходит лучше всего.</li>
+              <li><strong>Наушники.</strong> Проводные почти не дают задержки. Беспроводные тоже работают, просто один раз настройте сдвиг голоса.</li>
+              <li><strong>Заряд.</strong> Приходите с телефоном, заряженным хотя бы на 40%.</li>
+              <li><strong>Проверка дома.</strong> Перед первым походом включите фильм на телевизоре или ноутбуке и попробуйте Синхрон: так вы привыкнете к кнопкам и подберёте сдвиг для своих наушников.</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Price ======== -->
+  <section class="block" id="price">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Цена</h2>
+        <p>Без подписки и без аккаунта. Вы платите только за время, когда голос действительно играет.</p>
+      </div>
+      <div class="price">
+        <div>
+          <div class="price-amount">3 часа</div>
+          <div class="price-what">Бесплатно</div>
+          <p>Хватит на полноценный фильм в настоящем зале, чтобы проверить, как всё работает.</p>
+        </div>
+        <div>
+          <div class="price-amount accent">$1.99</div>
+          <div class="price-what">10 часов</div>
+          <p>Разовая покупка, это примерно пять фильмов. Когда часы закончатся, можно купить ещё.</p>
+        </div>
+      </div>
+      <p class="price-foot">Часы списываются, только пока голос синхронизирован и играет. Поиск места, реклама до начала фильма и пауза не считаются.</p>
+    </div>
+  </section>
+
+  <!-- ======== FAQ ======== -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Вопросы</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Это законно? Приложение что-то записывает?</summary>
+          <div class="a">
+            <p>Синхрон работает как обычный плеер: он воспроизводит файл, который вы добавили сами, и только вам в наушники. Он ничего не записывает и никуда не передаёт. Звук из зала обрабатывается на телефоне в реальном времени и сразу забывается.</p>
+            <p>Серверов, аккаунтов и аналитики у нас нет, поэтому отправлять данные просто некуда. Пользуйтесь файлами, которые вы вправе смотреть.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Что если в файле нет оригинальной дорожки?</summary>
+          <div class="a"><p>Тогда синхронизировать не получится. Телефон узнаёт момент фильма, сравнивая то, что слышит в зале, с оригинальной дорожкой из файла. Если в файле только русский звук, сравнивать не с чем. Какие дорожки есть в файле, приложение показывает при добавлении фильма.</p></div>
+        </details>
+        <details>
+          <summary>Зачем приложению микрофон?</summary>
+          <div class="a"><p>Чтобы слышать зал. Только так можно понять, на какой минуте фильм, и заметить, если копия в кинотеатре идёт чуть быстрее или в ней вырезана сцена. Звук не сохраняется и не покидает телефон.</p></div>
+        </details>
+        <details>
+          <summary>Работает с AirPods и другими беспроводными наушниками?</summary>
+          <div class="a"><p>Да, с любыми. У Bluetooth есть небольшая задержка звука. Если голос чуть отстаёт от губ, поправьте его в разделе «Сдвиг голоса», это займёт полминуты. Проводные наушники задержки почти не дают.</p></div>
+        </details>
+        <details>
+          <summary>Сильно ли садится батарея?</summary>
+          <div class="a"><p>Экран во время сеанса можно выключить, поэтому основной расход приходится на микрофон и воспроизведение звука. Для спокойствия приходите в кино с зарядом от 40%.</p></div>
+        </details>
+        <details>
+          <summary>Нужен ли интернет в кинотеатре?</summary>
+          <div class="a"><p>Нет. Всё работает на телефоне, интернет не нужен ни для поиска места, ни для воспроизведения.</p></div>
+        </details>
+        <details>
+          <summary>Что если я пропустил начало или пришёл посреди фильма?</summary>
+          <div class="a"><p>Ничего страшного. Нажмите «Старт» в любой момент: приложение найдёт текущее место, с какой бы минуты вы ни начали.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== Closing ======== -->
+  <section class="block closing">
+    <div class="wrap">
+      <h2>Следующий фильм посмотрите на русском</h2>
+      <div class="stores">
+        <!-- TODO: заменить на ссылку App Store после публикации -->
+        <a class="store" href="#appstore">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.73c-.03-2.67 2.18-3.96 2.28-4.02-1.24-1.82-3.18-2.07-3.87-2.1-1.65-.17-3.21.97-4.05.97-.83 0-2.12-.94-3.49-.92-1.8.03-3.45 1.04-4.38 2.65-1.87 3.24-.48 8.03 1.34 10.66.89 1.29 1.95 2.73 3.35 2.68 1.34-.05 1.85-.87 3.47-.87 1.62 0 2.08.87 3.5.84 1.44-.03 2.36-1.31 3.24-2.6 1.02-1.49 1.44-2.94 1.47-3.01-.03-.02-2.82-1.08-2.86-4.28zM13.7 4.88c.74-.9 1.24-2.14 1.1-3.38-1.07.04-2.36.71-3.12 1.6-.68.79-1.28 2.05-1.12 3.27 1.19.09 2.41-.61 3.14-1.49z"/></svg>
+          <span><small>Загрузите в</small><b>App Store</b></span>
+        </a>
+        <!-- TODO: заменить на ссылку Google Play после публикации -->
+        <a class="store" href="#googleplay">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#5BE49B" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#FFB547" d="m16.9 8.5-3.5 3.5 3.5 3.5 3.9-2.2c1-.6 1-2 0-2.6l-3.9-2.2z"/><path fill="#FF7A3D" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.9-6.6-3.5-3.5z"/><path fill="#F4F1EC" d="M13.4 12 16.9 8.5 5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12z"/></svg>
+          <span><small>Доступно в</small><b>Google Play</b></span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> Синхрон</span>
+    <nav aria-label="Документы">
+      <a href="#guide">Инструкция</a>
+      <a href="support.html">Поддержка</a>
+      <a href="privacy.html">Конфиденциальность</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>

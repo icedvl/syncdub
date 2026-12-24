@@ -75,12 +75,11 @@
     </div>
     <div class="video-card glass">
       <video controls playsinline preload="metadata" poster="../assets/og-pt.png">
-        <source src="../assets/demo-en.mp4" type="video/mp4">
+        <source src="../assets/demo2-en.mp4" type="video/mp4">
       </video>
     </div>
     <script>
-      // Приложение с версии 1.2 открывает страницу с ?hall=en или ?hall=es: видео с новым голосом под его демо.
-      // Без параметра — прежнее видео: под него вшито демо в приложениях 1.0–1.1.
+      // Приложение открывает страницу с ?hall=en или ?hall=es — видео под его демо, на каком бы языке ни была страница.
       (function () {
         var h = new URLSearchParams(location.search).get('hall');
         if (h !== 'en' && h !== 'es') return;

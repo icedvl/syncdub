@@ -78,6 +78,17 @@
         <source src="../assets/demo-en.mp4" type="video/mp4">
       </video>
     </div>
+    <script>
+      // Приложение с версии 1.2 открывает страницу с ?hall=en или ?hall=es: видео с новым голосом под его демо.
+      // Без параметра — прежнее видео: под него вшито демо в приложениях 1.0–1.1.
+      (function () {
+        var h = new URLSearchParams(location.search).get('hall');
+        if (h !== 'en' && h !== 'es') return;
+        var v = document.querySelector('.video-card video');
+        v.querySelector('source').src = '../assets/demo2-' + h + '.mp4';
+        v.load();
+      })();
+    </script>
     <p class="muted demo-note">Un seul écouteur suffit. C’est aussi l’occasion de régler le décalage du son pour vos écouteurs avant d’aller au cinéma.</p>
   </div>
 </main>

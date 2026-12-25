@@ -36,7 +36,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../assets/style.css?v=5">
+<link rel="stylesheet" href="../assets/style.css?v=6">
 
 </head>
 <body>
@@ -99,7 +99,7 @@
           <!-- Экран приложения. Чтобы показать настоящий скриншот, положите assets/app-<язык>.png и пересоберите сайт -->
           <div class="phone has-shot" role="img" aria-label="La app durante una sesión: la película está sincronizada en 1:12:34, quedan 3 horas">
             <div class="screen" aria-hidden="true">
-              <img class="shot" src="../assets/app-es.png" alt="" loading="eager" decoding="async">
+              <img class="shot" src="../assets/app-es.png?v=6" alt="" loading="eager" decoding="async">
               <div class="sbar">
                 <span>19:41</span>
                 <span class="island"></span>
@@ -134,8 +134,8 @@
                 </div>
               </div>
               <div class="shift mcard">
-                <span class="shift-label">Desfase del audio</span>
-                <div class="shift-row"><b>−</b><span class="shift-val">+0,15 s</span><b>+</b></div>
+                <span><i aria-hidden="true">▸▸</i>La voz va tarde</span>
+                <span><i aria-hidden="true">◂◂</i>La voz va antes</span>
               </div>
               <div class="again">Volver a buscar el punto</div>
               <div class="hint">Escucha con tus auriculares · audio sincronizado con la sala</div>
@@ -278,7 +278,7 @@
               <li><strong>Bloquea la pantalla.</strong> SyncDub sigue sonando y la luz del móvil no molesta a nadie.</li>
             </ol>
             <h4>Si la voz siempre va un poco adelantada o retrasada</h4>
-            <p>Suele ser cosa de los auriculares inalámbricos: el Bluetooth añade un pequeño retardo. Abre <span class="ui">Desfase del audio</span> y mueve la voz una fracción de segundo hasta que labios y voz coincidan. La app lo recuerda.</p>
+            <p>Toca <span class="ui">La voz va tarde</span> o <span class="ui">La voz va antes</span>: cada toque mueve la pista una décima de segundo y, si mantienes pulsado, va más rápido. Después la app vuelve a seguir la sala por su cuenta. Si se ha perdido del todo, toca <span class="ui">Volver a buscar el punto</span>.</p>
             <h4>Si algo sale mal</h4>
             <p>Toca <span class="ui">Volver a buscar el punto</span>. La app vuelve a escuchar la sala y encuentra el momento actual. Hazlo cuando en pantalla hablen o haya música: en una escena silenciosa no hay nada que reconocer y la búsqueda tarda más.</p>
           </section>
@@ -289,9 +289,9 @@
               <li><strong>La pista original.</strong> Un archivo solo con la pista en tu idioma suele funcionar bien. Si tarda en encontrar el punto o se descuadra en escenas casi solo de diálogo, usa un archivo que también tenga la pista original.</li>
               <li><strong>Escenas silenciosas.</strong> Mientras la sala está en silencio, tu pista sigue al mismo ritmo. Cuando vuelve el sonido, la app se sincroniza de nuevo con la película.</li>
               <li><strong>Dónde sentarte.</strong> Mejor en el centro de la sala. Pegado a un altavoz, el micrófono oye peor la película.</li>
-              <li><strong>Auriculares.</strong> Los de cable casi no tienen retardo. Los inalámbricos también funcionan: ajusta el desfase una vez.</li>
+              <li><strong>Auriculares.</strong> Sirven con cable o inalámbricos. Mejor no uses el altavoz del móvil: el micrófono oye la voz junto con la película y la app se pierde más a menudo.</li>
               <li><strong>Batería.</strong> Ve con al menos un 40&nbsp;% de carga.</li>
-              <li><strong>Pruébalo en casa.</strong> Antes de tu primera sesión, pon una película en la tele o el portátil e inicia SyncDub. Así ajustas también el desfase de tus auriculares.</li>
+              <li><strong>Pruébalo en casa.</strong> Antes de tu primera sesión, pon una película en la tele o el portátil e inicia SyncDub.</li>
             </ul>
           </section>
         </div>
@@ -346,7 +346,7 @@
         </details>
         <details>
           <summary>¿Funciona con AirPods y otros auriculares inalámbricos?</summary>
-          <div class="a"><p>Sí. El Bluetooth añade un pequeño retardo, así que la voz puede ir algo detrás de los labios. Corrígelo una vez en «Desfase del audio» y la app lo recordará. Los auriculares con cable casi no tienen retardo.</p></div>
+          <div class="a"><p>Sí, sirven todos, con cable o inalámbricos. La app ya tiene en cuenta el retardo del Bluetooth. Si aun así la voz no cuadra con los labios, muévela con «La voz va tarde» y «La voz va antes».</p></div>
         </details>
         <details>
           <summary>¿Gasta mucha batería?</summary>
@@ -397,7 +397,7 @@
     </nav>
   </div>
 </footer>
-<script src="../assets/main.js?v=5" defer></script>
+<script src="../assets/main.js?v=6" defer></script>
 
 </body>
 </html>

@@ -36,7 +36,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../assets/style.css?v=5">
+<link rel="stylesheet" href="../assets/style.css?v=6">
 
 </head>
 <body>
@@ -99,7 +99,7 @@
           <!-- Экран приложения. Чтобы показать настоящий скриншот, положите assets/app-<язык>.png и пересоберите сайт -->
           <div class="phone has-shot" role="img" aria-label="Die App während der Vorstellung: Der Film läuft synchron bei 1:12:34, noch 3 Stunden übrig">
             <div class="screen" aria-hidden="true">
-              <img class="shot" src="../assets/app-de.png" alt="" loading="eager" decoding="async">
+              <img class="shot" src="../assets/app-de.png?v=6" alt="" loading="eager" decoding="async">
               <div class="sbar">
                 <span>19:41</span>
                 <span class="island"></span>
@@ -134,8 +134,8 @@
                 </div>
               </div>
               <div class="shift mcard">
-                <span class="shift-label">Tonversatz</span>
-                <div class="shift-row"><b>−</b><span class="shift-val">+0,15 s</span><b>+</b></div>
+                <span><i aria-hidden="true">▸▸</i>Stimme zu spät</span>
+                <span><i aria-hidden="true">◂◂</i>Stimme zu früh</span>
               </div>
               <div class="again">Stelle neu suchen</div>
               <div class="hint">Hör mit deinen Kopfhörern · Ton synchron zum Saal</div>
@@ -278,7 +278,7 @@
               <li><strong>Bildschirm sperren.</strong> SyncDub spielt weiter, und dein Display stört niemanden in der Reihe.</li>
             </ol>
             <h4>Wenn der Ton immer etwas zu früh oder zu spät kommt</h4>
-            <p>Meist liegt das an kabellosen Kopfhörern: Bluetooth verzögert den Ton ein wenig. Öffne <span class="ui">Tonversatz</span> und verschieb den Ton um Bruchteile einer Sekunde, bis Lippen und Sprache zusammenpassen. Die App merkt sich die Einstellung.</p>
+            <p>Tippe auf <span class="ui">Stimme zu spät</span> oder <span class="ui">Stimme zu früh</span>: Jedes Tippen verschiebt die Tonspur um eine Zehntelsekunde, beim Halten geht es schneller. Danach folgt die App dem Saal wieder von selbst. Ist die Stelle ganz verloren, tippe auf <span class="ui">Stelle neu suchen</span>.</p>
             <h4>Wenn etwas schiefgeht</h4>
             <p>Tippe auf <span class="ui">Stelle neu suchen</span>. Die App hört noch einmal in den Saal und findet die aktuelle Stelle. Am besten, wenn gerade gesprochen wird oder Musik läuft: In einer stillen Szene gibt es nichts zu erkennen, dann dauert die Suche länger.</p>
           </section>
@@ -289,9 +289,9 @@
               <li><strong>Originalspur.</strong> Eine Datei nur mit der Tonspur in deiner Sprache funktioniert meistens gut. Dauert die Suche lange oder verrutscht die Stelle in Szenen mit fast nur Dialog, nimm eine Datei, in der auch die Originalspur steckt.</li>
               <li><strong>Stille Szenen.</strong> Solange es im Saal still ist, läuft deine Tonspur im gleichen Tempo weiter. Kommt der Ton zurück, gleicht die App sich wieder mit dem Film ab.</li>
               <li><strong>Sitzplatz.</strong> Am besten in der Mitte des Saals. Direkt neben einem Lautsprecher hört das Mikrofon den Film schlechter.</li>
-              <li><strong>Kopfhörer.</strong> Kabelgebundene haben kaum Verzögerung. Kabellose funktionieren auch, stell einfach einmal den Tonversatz ein.</li>
+              <li><strong>Kopfhörer.</strong> Es gehen kabelgebundene und kabellose. Hör lieber nicht über den Handylautsprecher: Das Mikrofon hört die Stimme zusammen mit dem Film, und die App verliert öfter die Stelle.</li>
               <li><strong>Akku.</strong> Komm mit mindestens 40 % Ladung.</li>
-              <li><strong>Zu Hause testen.</strong> Spiel vor dem ersten Kinobesuch einen Film auf dem Fernseher oder Laptop ab und starte SyncDub. Dabei kannst du gleich den Tonversatz für deine Kopfhörer einstellen.</li>
+              <li><strong>Zu Hause testen.</strong> Spiel vor dem ersten Kinobesuch einen Film auf dem Fernseher oder Laptop ab und starte SyncDub.</li>
             </ul>
           </section>
         </div>
@@ -346,7 +346,7 @@
         </details>
         <details>
           <summary>Funktioniert es mit AirPods und anderen kabellosen Kopfhörern?</summary>
-          <div class="a"><p>Ja. Bluetooth verzögert den Ton ein wenig, deshalb kann die Stimme leicht hinter den Lippen herhinken. Stell das einmal im „Tonversatz“ ein, die App merkt es sich. Kabelgebundene Kopfhörer haben kaum Verzögerung.</p></div>
+          <div class="a"><p>Ja, es gehen alle, mit Kabel und ohne. Die Bluetooth-Verzögerung berücksichtigt die App selbst. Passt die Stimme trotzdem nicht zu den Lippen, verschieb sie mit „Stimme zu spät“ und „Stimme zu früh“.</p></div>
         </details>
         <details>
           <summary>Wie viel Akku braucht das?</summary>
@@ -397,7 +397,7 @@
     </nav>
   </div>
 </footer>
-<script src="../assets/main.js?v=5" defer></script>
+<script src="../assets/main.js?v=6" defer></script>
 
 </body>
 </html>

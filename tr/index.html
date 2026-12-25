@@ -36,7 +36,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../assets/style.css?v=5">
+<link rel="stylesheet" href="../assets/style.css?v=6">
 
 </head>
 <body>
@@ -99,7 +99,7 @@
           <!-- Экран приложения. Чтобы показать настоящий скриншот, положите assets/app-<язык>.png и пересоберите сайт -->
           <div class="phone has-shot" role="img" aria-label="Seans sırasında uygulama: film 1:12:34&#x27;te senkronize, 3 saat kaldı">
             <div class="screen" aria-hidden="true">
-              <img class="shot" src="../assets/app-tr.png" alt="" loading="eager" decoding="async">
+              <img class="shot" src="../assets/app-tr.png?v=6" alt="" loading="eager" decoding="async">
               <div class="sbar">
                 <span>19:41</span>
                 <span class="island"></span>
@@ -134,8 +134,8 @@
                 </div>
               </div>
               <div class="shift mcard">
-                <span class="shift-label">Ses kaydırma</span>
-                <div class="shift-row"><b>−</b><span class="shift-val">+0,15 sn</span><b>+</b></div>
+                <span><i aria-hidden="true">▸▸</i>Ses geç geliyor</span>
+                <span><i aria-hidden="true">◂◂</i>Ses erken geliyor</span>
               </div>
               <div class="again">Yeri yeniden bul</div>
               <div class="hint">Kulaklıkla dinle · ses salonla senkron</div>
@@ -278,7 +278,7 @@
               <li><strong>Ekranı kilitle.</strong> SyncDub çalmaya devam eder, ekranın ışığı da kimseyi rahatsız etmez.</li>
             </ol>
             <h4>Ses hep biraz erken ya da geç geliyorsa</h4>
-            <p>Bu genelde kablosuz kulaklıktan kaynaklanır: Bluetooth sese küçük bir gecikme ekler. <span class="ui">Ses kaydırma</span>'yı aç ve dudaklarla konuşma eşleşene kadar sesi saniyenin bir kesri kadar kaydır. Uygulama bu ayarı hatırlar.</p>
+            <p><span class="ui">Ses geç geliyor</span> ya da <span class="ui">Ses erken geliyor</span> düğmesine dokun: her dokunuş sesi saniyenin onda biri kadar kaydırır, basılı tutarsan daha hızlı gider. Sonra uygulama salonu yine kendi takip eder. Yeri tamamen kaybettiyse <span class="ui">Yeri yeniden bul</span> düğmesine dokun.</p>
             <h4>Bir şeyler ters giderse</h4>
             <p><span class="ui">Yeri yeniden bul</span>'a dokun. Uygulama salonu yeniden dinler ve o anki yeri bulur. Bunu perdede konuşma ya da müzik varken yap: sessiz bir sahnede filmi tanıyacak bir şey olmadığı için arama uzar.</p>
           </section>
@@ -289,9 +289,9 @@
               <li><strong>Orijinal ses.</strong> Yalnızca kendi dilinde ses parçası olan bir dosya genelde iyi çalışır. Yer bulmak uzun sürüyorsa ya da neredeyse tamamen diyalog olan sahnelerde senkron kayıyorsa, orijinal sesi de olan bir dosya kullan.</li>
               <li><strong>Sessiz sahneler.</strong> Salon sessizken ses parçan aynı hızda çalmaya devam eder. Ses geri gelince uygulama filmi yeniden kontrol eder.</li>
               <li><strong>Nereye oturmalı.</strong> En iyisi salonun ortası. Hoparlörün hemen yanında mikrofon filmi daha az net duyar.</li>
-              <li><strong>Kulaklık.</strong> Kablolu kulaklıklarda neredeyse hiç gecikme yok. Kablosuzlar da çalışır; ses kaydırmayı bir kez ayarlaman yeterli.</li>
+              <li><strong>Kulaklık.</strong> Kablolu da olur, kablosuz da. Telefonun hoparlörünü kullanmamak daha iyi: mikrofon sesi filmle birlikte duyar ve uygulama yeri daha sık kaybeder.</li>
               <li><strong>Şarj.</strong> En az %40 şarjla gel.</li>
-              <li><strong>Evde dene.</strong> İlk seferden önce televizyonda ya da dizüstünde bir film aç ve SyncDub'ı başlat. Kulaklığına göre ses kaydırmayı ayarlamak için de iyi bir fırsat.</li>
+              <li><strong>Evde dene.</strong> İlk seferden önce televizyonda ya da dizüstünde bir film aç ve SyncDub'ı başlat.</li>
             </ul>
           </section>
         </div>
@@ -346,7 +346,7 @@
         </details>
         <details>
           <summary>AirPods ve diğer kablosuz kulaklıklarla çalışır mı?</summary>
-          <div class="a"><p>Evet. Bluetooth sese küçük bir gecikme ekler, bu yüzden ses dudakların biraz gerisinde kalabilir. Ses kaydırma ile bir kez düzelt, uygulama ayarı hatırlar. Kablolu kulaklıklarda neredeyse hiç gecikme yok.</p></div>
+          <div class="a"><p>Evet, kablolu ya da kablosuz her kulaklık olur. Bluetooth gecikmesini uygulama kendisi hesaba katar. Ses yine de dudaklara uymuyorsa “Ses geç geliyor” ve “Ses erken geliyor” düğmeleriyle kaydır.</p></div>
         </details>
         <details>
           <summary>Çok pil harcar mı?</summary>
@@ -397,7 +397,7 @@
     </nav>
   </div>
 </footer>
-<script src="../assets/main.js?v=5" defer></script>
+<script src="../assets/main.js?v=6" defer></script>
 
 </body>
 </html>

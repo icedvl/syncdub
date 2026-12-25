@@ -36,7 +36,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../assets/style.css?v=5">
+<link rel="stylesheet" href="../assets/style.css?v=6">
 
 </head>
 <body>
@@ -99,7 +99,7 @@
           <!-- Экран приложения. Чтобы показать настоящий скриншот, положите assets/app-<язык>.png и пересоберите сайт -->
           <div class="phone has-shot" role="img" aria-label="O app durante uma sessão: o filme está sincronizado em 1:12:34, restam 3 horas">
             <div class="screen" aria-hidden="true">
-              <img class="shot" src="../assets/app-pt.png" alt="" loading="eager" decoding="async">
+              <img class="shot" src="../assets/app-pt.png?v=6" alt="" loading="eager" decoding="async">
               <div class="sbar">
                 <span>19:41</span>
                 <span class="island"></span>
@@ -134,8 +134,8 @@
                 </div>
               </div>
               <div class="shift mcard">
-                <span class="shift-label">Ajuste do áudio</span>
-                <div class="shift-row"><b>−</b><span class="shift-val">+0,15 s</span><b>+</b></div>
+                <span><i aria-hidden="true">▸▸</i>Voz atrasada</span>
+                <span><i aria-hidden="true">◂◂</i>Voz adiantada</span>
               </div>
               <div class="again">Encontrar o ponto de novo</div>
               <div class="hint">Ouça nos fones · áudio sincronizado com a sala</div>
@@ -278,7 +278,7 @@
               <li><strong>Bloqueie a tela.</strong> O SyncDub continua tocando, e a luz do celular não incomoda ninguém.</li>
             </ol>
             <h4>Se a voz está sempre um pouco adiantada ou atrasada</h4>
-            <p>Geralmente são os fones sem fio: o Bluetooth acrescenta um pequeno atraso no som. Abra <span class="ui">Ajuste do áudio</span> e mova a voz uma fração de segundo até a fala bater com os lábios. O app guarda esse ajuste.</p>
+            <p>Toque em <span class="ui">Voz atrasada</span> ou <span class="ui">Voz adiantada</span>: cada toque move a faixa um décimo de segundo e, se você segurar, ela anda mais rápido. Depois o app volta a seguir a sala sozinho. Se ele se perdeu de vez, toque em <span class="ui">Encontrar o ponto de novo</span>.</p>
             <h4>Se algo der errado</h4>
             <p>Toque em <span class="ui">Encontrar o ponto de novo</span>. O app escuta a sala outra vez e encontra o momento atual. Faça isso quando tiver fala ou música na tela: numa cena silenciosa não há pelo que reconhecer o filme, e a busca demora mais.</p>
           </section>
@@ -289,9 +289,9 @@
               <li><strong>A faixa original.</strong> Um arquivo só com a faixa no seu idioma costuma funcionar bem. Se o app demora para encontrar o ponto ou perde a sincronia em cenas quase só de diálogo, use um arquivo que tenha também a faixa original.</li>
               <li><strong>Cenas silenciosas.</strong> Enquanto a sala está em silêncio, sua faixa continua no mesmo ritmo. Quando o som volta, o app confere de novo com o filme.</li>
               <li><strong>Onde sentar.</strong> O meio da sala é o melhor lugar. Colado numa caixa de som, o microfone ouve o filme com menos clareza.</li>
-              <li><strong>Fones.</strong> Os com fio quase não têm atraso. Os sem fio também funcionam; é só fazer o ajuste do áudio uma vez.</li>
+              <li><strong>Fones.</strong> Servem com fio ou sem fio. Só evite o alto-falante do celular: o microfone ouve a voz junto com o filme e o app se perde com mais frequência.</li>
               <li><strong>Bateria.</strong> Chegue com pelo menos 40% de carga.</li>
-              <li><strong>Teste em casa.</strong> Antes da primeira sessão, coloque um filme na TV ou no notebook e inicie o SyncDub. Aproveite para acertar o ajuste dos seus fones.</li>
+              <li><strong>Teste em casa.</strong> Antes da primeira sessão, coloque um filme na TV ou no notebook e inicie o SyncDub.</li>
             </ul>
           </section>
         </div>
@@ -346,7 +346,7 @@
         </details>
         <details>
           <summary>Funciona com AirPods e outros fones sem fio?</summary>
-          <div class="a"><p>Sim. O Bluetooth acrescenta um pequeno atraso no som, então a voz pode ficar um pouco atrás dos lábios. Corrija uma vez no Ajuste do áudio e o app guarda a configuração. Fones com fio quase não têm atraso.</p></div>
+          <div class="a"><p>Sim, qualquer fone serve, com ou sem fio. O próprio app leva em conta o atraso do Bluetooth. Se mesmo assim a voz não bater com os lábios, mova com “Voz atrasada” e “Voz adiantada”.</p></div>
         </details>
         <details>
           <summary>Gasta muita bateria?</summary>
@@ -397,7 +397,7 @@
     </nav>
   </div>
 </footer>
-<script src="../assets/main.js?v=5" defer></script>
+<script src="../assets/main.js?v=6" defer></script>
 
 </body>
 </html>

@@ -36,7 +36,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../assets/style.css?v=5">
+<link rel="stylesheet" href="../assets/style.css?v=6">
 
 </head>
 <body>
@@ -99,7 +99,7 @@
           <!-- Экран приложения. Чтобы показать настоящий скриншот, положите assets/app-<язык>.png и пересоберите сайт -->
           <div class="phone has-shot" role="img" aria-label="L’app pendant une séance : le film est synchronisé à 1:12:34, il reste 3 heures">
             <div class="screen" aria-hidden="true">
-              <img class="shot" src="../assets/app-fr.png" alt="" loading="eager" decoding="async">
+              <img class="shot" src="../assets/app-fr.png?v=6" alt="" loading="eager" decoding="async">
               <div class="sbar">
                 <span>19:41</span>
                 <span class="island"></span>
@@ -134,8 +134,8 @@
                 </div>
               </div>
               <div class="shift mcard">
-                <span class="shift-label">Décalage du son</span>
-                <div class="shift-row"><b>−</b><span class="shift-val">+0,15 s</span><b>+</b></div>
+                <span><i aria-hidden="true">▸▸</i>Voix en retard</span>
+                <span><i aria-hidden="true">◂◂</i>Voix en avance</span>
               </div>
               <div class="again">Retrouver le passage</div>
               <div class="hint">Écoutez dans vos écouteurs · son synchronisé avec la salle</div>
@@ -278,7 +278,7 @@
               <li><strong>Verrouillez l’écran.</strong> SyncDub continue de jouer, et la lumière du téléphone ne gêne pas vos voisins.</li>
             </ol>
             <h4>Si la voix arrive toujours un peu trop tôt ou trop tard</h4>
-            <p>C’est en général la faute des écouteurs sans fil : le Bluetooth ajoute un léger retard au son. Ouvrez <span class="ui">Décalage du son</span> et décalez la voix d’une fraction de seconde jusqu’à ce que lèvres et paroles coïncident. L’app s’en souviendra.</p>
+            <p>Touchez <span class="ui">Voix en retard</span> ou <span class="ui">Voix en avance</span> : chaque appui déplace la piste d’un dixième de seconde, et un appui long va plus vite. Ensuite, l’app se remet à suivre la salle toute seule. Si elle s’est complètement perdue, touchez <span class="ui">Retrouver le passage</span>.</p>
             <h4>Si quelque chose ne va pas</h4>
             <p>Touchez <span class="ui">Retrouver le passage</span>. L’app réécoute la salle et retrouve le moment en cours. Faites‑le quand on parle ou qu’il y a de la musique à l’écran : dans une scène silencieuse, il n’y a rien à reconnaître et la recherche prend plus de temps.</p>
           </section>
@@ -289,9 +289,9 @@
               <li><strong>La piste originale.</strong> Un fichier avec seulement la piste dans votre langue fonctionne en général bien. Si le passage met du temps à être trouvé ou décroche dans les scènes presque entièrement dialoguées, prenez un fichier qui contient aussi la piste originale.</li>
               <li><strong>Scènes calmes.</strong> Tant que la salle est silencieuse, votre piste continue au même rythme. Quand le son revient, l’app se recale sur le film.</li>
               <li><strong>Où s’asseoir.</strong> Le milieu de la salle est idéal. Juste à côté d’une enceinte, le micro entend moins bien le film.</li>
-              <li><strong>Écouteurs.</strong> Les filaires n’ont presque pas de retard. Les sans‑fil marchent aussi : réglez simplement le décalage du son une fois.</li>
+              <li><strong>Écouteurs.</strong> Filaires ou sans fil, les deux marchent. Évitez le haut-parleur du téléphone : le micro entend la voix en même temps que le film, et l’app se perd plus souvent.</li>
               <li><strong>Batterie.</strong> Venez avec au moins 40 % de charge.</li>
-              <li><strong>Testez chez vous.</strong> Avant votre première séance, lancez un film sur la télé ou l’ordinateur et démarrez SyncDub. C’est aussi le bon moment pour régler le décalage de vos écouteurs.</li>
+              <li><strong>Testez chez vous.</strong> Avant votre première séance, lancez un film sur la télé ou l’ordinateur et démarrez SyncDub.</li>
             </ul>
           </section>
         </div>
@@ -346,7 +346,7 @@
         </details>
         <details>
           <summary>Ça marche avec des AirPods et d’autres écouteurs sans fil ?</summary>
-          <div class="a"><p>Oui. Le Bluetooth ajoute un léger retard, la voix peut donc être un peu en décalage avec les lèvres. Corrigez‑le une fois dans « Décalage du son », l’app s’en souviendra. Les écouteurs filaires n’ont presque pas de retard.</p></div>
+          <div class="a"><p>Oui, tous les écouteurs conviennent, filaires ou sans fil. L’app tient compte elle-même du retard du Bluetooth. Si la voix ne colle toujours pas aux lèvres, déplacez-la avec « Voix en retard » et « Voix en avance ».</p></div>
         </details>
         <details>
           <summary>Ça consomme beaucoup de batterie ?</summary>
@@ -397,7 +397,7 @@
     </nav>
   </div>
 </footer>
-<script src="../assets/main.js?v=5" defer></script>
+<script src="../assets/main.js?v=6" defer></script>
 
 </body>
 </html>
